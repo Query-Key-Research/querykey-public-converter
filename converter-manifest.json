@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-05-30T17:22:33.526Z",
+  "policyVersion": "2026-03-25",
+  "tier": "public",
+  "gitSha": null,
+  "source": {
+    "path": "src/utils/qkeyConverter.js",
+    "sha256": "8bcb546d71d2c30d44437ae9c421235c9fdc94a25aa7b3636ad398102f8eb21b"
+  },
+  "entry": "sdks/Public-QkeyConverter/js/qkeyConverter.js",
+  "fileCount": 26,
+  "exportsInventoryFile": "metadata/exports.json",
+  "checksumsFile": "metadata/SHA256SUMS"
+}

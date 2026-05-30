@@ -1,0 +1,9 @@
+{
+  "tier": "public",
+  "exports": [
+    "default",
+    "jsonFormatExtension",
+    "textRecordsExtension",
+    "timingExtension"
+  ]
+}
